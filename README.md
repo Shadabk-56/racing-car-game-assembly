@@ -22,7 +22,7 @@ Built as the final project of **COAL (Computer Organization & Assembly Language)
 |:--:|:--:|
 | ![Level 2](docs/screenshots/level2.png) | ![Result](docs/screenshots/result.png) |
 
-▶️ **Demo video:** _add your link here_ (YouTube / Google Drive)
+▶️ **Demo video:** _https://youtu.be/5-cQ4-PRMvE
 
 ---
 
