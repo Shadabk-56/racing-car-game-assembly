@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.log
+*.user
+*.suo
+*.tlog
+
+# the score file is created when you play (it holds your own scores)
+leaderboard.dat
